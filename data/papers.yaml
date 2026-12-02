@@ -12,7 +12,7 @@
 #   abstract         One-paragraph abstract
 #   job_market_paper true for the job market paper only
 
-- title: "Flights to Safety in Local Currency Corporate Bonds: Local Investors in Emerging Markets"
+- title: "Flights to Safety in Local Currency Corporate Bonds: The Role of Local Investors in Emerging Markets"
   coauthors: []
   year: 2026
   status: "working paper"
@@ -21,17 +21,21 @@
   link: ""
   job_market_paper: true
   abstract: >-
-    This paper studies the transmission of global financial shocks to local currency corporate
-    bonds in emerging markets. I find that local currency corporate bonds are the most insulated
-    emerging market asset class from global risk factors: local currency credit spreads tighten
-    relative to the local risk-free benchmark when global risks rise. Using security-level holding
-    composition data from Indonesia, I document strong inflows from local mutual funds and banks
-    into local currency corporate bonds during periods of elevated global risk. Following a
-    tightening of global financial conditions, local currency corporate bonds with stronger
-    safe-haven demand from these price-sensitive local investors experience a greater compression
-    of their yield spreads. These findings highlight the importance of understanding the growing
-    role of local investors in shaping emerging market financial conditions and fluctuations in
-    borrowing costs.
+    I study how global financial shocks transmit to local currency corporate bonds in emerging
+    market economies. Unlike other emerging market asset classes, local currency corporate bonds
+    have low foreign ownership and exhibit a countercyclical response to global risk: their credit
+    spreads over local sovereign benchmarks tighten when global risk rises. Using administrative
+    security-level holdings data from Indonesia, I document that local mutual funds and banks
+    rotate their portfolios out of domestic equities into corporate bonds when global financial
+    conditions tighten. Exploiting cross-sectional variation in investor ownership dynamics, I show
+    that corporate bonds receiving greater safe-haven inflows from these price-elastic local
+    investors experience larger declines in their credit spreads. This local investor demand
+    channel quantitatively accounts for nearly the entire market-wide spread compression. A simple
+    equilibrium model in which local investors seek safety in assets least exposed to foreign
+    selling pressure rationalizes these regularities. My findings highlight the central role of
+    local institutional investors in shaping emerging market credit conditions and suggest that
+    fostering a price-elastic domestic investor base can strengthen the resilience of corporate
+    bond markets to global shocks.
 
 - title: "The Foreign Dollar Corporate Bond Pricing Puzzle"
   coauthors: []
